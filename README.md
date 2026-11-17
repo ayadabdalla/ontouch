@@ -5,13 +5,13 @@
 <p align="center">
   <img src="docs/digit_grasp.gif" width="420" alt="Grasping an egg: target object, RGB view of the robot, and the left and right DIGIT touch images">
   <img src="docs/cup_grasp.gif" width="420" alt="Grasping a patterned cup: target object, RGB view of the robot, and the left and right DIGIT touch images">
-  <br><em>Left: an egg grasped by the force controller built on Sparsh, which regulates the grip from the DIGIT touch images. Right: a patterned cup grasped with the interactive 3D controller. Each panel shows the target object, the RGB view, and the left and right DIGIT images.</em>
+  <br><em>An egg grasped by the force controller built on Sparsh, which regulates the grip from the DIGIT touch images, and a patterned cup grasped with the interactive 3D controller. Each panel shows the target object, the RGB view, and the left and right DIGIT images.</em>
 </p>
 
 <p align="center">
   <img src="docs/mandarin_overlay.png" width="420" alt="A peeled mandarin held between the DIGIT-equipped fingers, with its mask overlaid">
   <img src="docs/strawberry_overlay.png" width="420" alt="A strawberry held between the DIGIT-equipped fingers, with its mask overlaid">
-  <br><em>A peeled mandarin (left) and a strawberry (right) between the DIGIT-equipped fingers, with the object mask overlaid.</em>
+  <br><em>A peeled mandarin and a strawberry between the DIGIT-equipped fingers, with the object mask overlaid.</em>
 </p>
 
 > **Unpublished research — all rights reserved.** You are welcome to read this repository, but it is not open source. Publishing any part of it, including the Geometric Force theory, reusing the code, or redistributing it requires the author's written permission. See [LICENSE](LICENSE).
