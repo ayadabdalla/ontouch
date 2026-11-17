@@ -38,3 +38,7 @@ wandb/
 
 # README images
 !docs/*.png
+
+# Local Claude Code guide (not published)
+CLAUDE.md
+MUJOCO_LOG.TXT

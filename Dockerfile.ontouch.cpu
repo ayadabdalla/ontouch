@@ -1,3 +1,7 @@
+# NOTE: not maintained. This image does not build as is: requirements-cpu.txt,
+# which it installs from below, is not included in the repository.
+# The supported setup is Dockerfile.ontouch.gpu.
+
 FROM ubuntu:24.04
 
 # ── Build args ────────────────────────────────────────────────────────────────
