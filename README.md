@@ -14,7 +14,7 @@
   <br><em>A peeled mandarin and a strawberry between the DIGIT-equipped fingers, with the object mask overlaid.</em>
 </p>
 
-> **Research code — all rights reserved.** This is an experimental repository: the code is under active development and may change or break without notice. You are welcome to read this repository, but it is not open source. Reusing the code, redistributing it, or publishing any part of the repository or results obtained with it requires the author's written permission. See [LICENSE](LICENSE). The Geometric Force theory itself is published as the preprint *Geo-Force: A Theory of Force Sensing from Object Geometry* (A. Ayad, 2026, [arXiv:2611.26992](https://arxiv.org/abs/2611.26992)); please [cite it](#citation) when you refer to the theory.
+> **Research code — all rights reserved.** This is an experimental repository: the code is under active development and may change or break without notice. You are welcome to read this repository, but it is not open source. Reusing the code, redistributing it, or publishing any part of the repository or results obtained with it requires the author's written permission. See [LICENSE](LICENSE).
 
 ---
 
@@ -23,6 +23,8 @@
 <p align="center">
   <img src="docs/geometric_force_explainer.gif" width="640" alt="Animated explainer of the Geometric Force">
 </p>
+
+This line of work began with [Imagine2touch](https://arxiv.org/abs/2405.01192) and [PseudoTouch](https://arxiv.org/abs/2403.15107) and continued with Abdullah's doctoral proposal [*Robotic Touch in the Age of Learning*](docs/doctoral_proposal.md), defended at the University of Technology Nuremberg, and the experiments in this repository, along with more of Abdullah's work that is not listed here. From there, it moved toward a more comprehensive theory. Its preliminary form is the Geometric Force, summarized in the animation above and published as the preprint *Geo-Force: A Theory of Force Sensing from Object Geometry* (A. Ayad, 2026, [arXiv:2611.26992](https://arxiv.org/abs/2611.26992)); please [cite it](#citation) when you refer to the theory.
 
 ---
 
