@@ -11,8 +11,8 @@ open source, and no license to use it is granted except as stated below.
    explainer video docs/geometric_force_explainer.mp4 and its GIF version
    docs/geometric_force_explainer.gif, and the ideas,
    definitions, and results they present, which belong to the author's
-   unpublished work "Geo-Force: A Theory of Force Sensing from Object
-   Geometry" (the "Geometric Force theory").
+   work "Geo-Force: A Theory of Force Sensing from Object Geometry"
+   (arXiv:2611.26992; the "Geometric Force theory").
 
 2. What you may do
    You may view and read the Material, and fork it on GitHub to the extent
@@ -32,8 +32,9 @@ open source, and no license to use it is granted except as stated below.
    f) use the Material for any commercial purpose.
 
 4. Citation
-   Once the author has published the Geometric Force theory, any discussion or
-   use of it that the author permits must cite that publication.
+   The Geometric Force theory is published as the preprint arXiv:2611.26992
+   (https://arxiv.org/abs/2611.26992). Any discussion of it, and any use of it
+   that the author permits, must cite that publication.
 
 5. Third-party components
    Third-party software included in or referenced by this repository (for

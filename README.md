@@ -14,7 +14,7 @@
   <br><em>A peeled mandarin and a strawberry between the DIGIT-equipped fingers, with the object mask overlaid.</em>
 </p>
 
-> **Unpublished research — all rights reserved.** You are welcome to read this repository, but it is not open source. Publishing any part of it, including the Geometric Force theory, reusing the code, or redistributing it requires the author's written permission. See [LICENSE](LICENSE).
+> **Research code — all rights reserved.** This is an experimental repository: the code is under active development and may change or break without notice. You are welcome to read this repository, but it is not open source. Reusing the code, redistributing it, or publishing any part of the repository or results obtained with it requires the author's written permission. See [LICENSE](LICENSE). The Geometric Force theory itself is published as the preprint *Geo-Force: A Theory of Force Sensing from Object Geometry* (A. Ayad, 2026, [arXiv:2611.26992](https://arxiv.org/abs/2611.26992)); please [cite it](#citation) when you refer to the theory.
 
 ---
 
@@ -65,6 +65,22 @@ Robot scripts reach the Franka RPC server at `$ONTOUCH_ROBOT_URL` (default `http
 - **FoundationPose** — Wen et al., *FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects*, CVPR 2024, arXiv:2312.08344. [GitHub](https://github.com/NVlabs/FoundationPose)
 - **RoMa** — Edstedt et al., *RoMa: Robust Dense Feature Matching*, arXiv:2305.15404. [Project page](https://parskatt.github.io/RoMa/)
 - **CoTracker** — Karaev et al., *CoTracker: It is Better to Track Together*, arXiv:2307.07635. [Project page](https://co-tracker.github.io/)
+
+## Citation
+
+If you refer to the Geometric Force theory, please cite the preprint:
+
+```bibtex
+@misc{ayad2026geoforcetheoryforcesensing,
+      title={Geo-Force: A Theory of Force Sensing from Object Geometry},
+      author={Abdullah Ayad},
+      year={2026},
+      eprint={2611.26992},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2611.26992},
+}
+```
 
 ## License
 
